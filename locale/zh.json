@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "全局任务",
+    "description": "在 DSH 对话中用工具和 /global-tasks 命令新增、修改、开关或删除所有会话生效的持久全局任务。",
+    "detail": "docs/DETAIL.md"
+  }
+}

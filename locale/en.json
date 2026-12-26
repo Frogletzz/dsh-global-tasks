@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Global tasks",
+    "description": "Manage persistent global tasks that can be added, edited, toggled, or deleted from chat with tools and the /global-tasks command.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,3 @@
+- insert:
+    - id: global-tasks
+      name: 'dsh-global-tasks'
